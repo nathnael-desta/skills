@@ -51,6 +51,15 @@ Update, list, remove and the lock file: [docs/installation.md](docs/installation
   the user's own browser: prompt template, parallel tabs, extraction, and
   checking key numbers against the sources. Needs the `browse` CLI.
 
+### Workflows
+
+- `ship-spec` - execute a `to-spec` / `to-tickets` task graph using `pstack`
+  discipline: run `architect` once when shared boundaries are missing, ensure a
+  `verify-<app>` skill exists before scaling out, loop the unblocked frontier
+  with `tdd` and live verification, clean diffs with `no-comments`, vet numbers
+  with `benchmark-checklist`, log decisions with `show-me-your-work`, and close
+  with `code-review` and `interrogate` before opening a PR.
+
 ## Development
 
 ```bash
